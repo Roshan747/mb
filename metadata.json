@@ -1,0 +1,8 @@
+{
+  "name": "imagemb2kb",
+  "description": "Professional image toolkit for converting MB to KB, editing PDFs, resizing, and optimizing media with high efficiency.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
